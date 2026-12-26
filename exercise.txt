@@ -1,0 +1,9 @@
+build a complete data processing pipeline that upload raw data to amazon s3, catalog the dataset with aws glue, run etl jobs to clean and aggregate the data, and orchestrate the workflow using aws step function for reliable, repeatable processing
+
+---------
+
+build a complete data processing pipeline that upload raw data to adls, catalog the dataset with azure, run etl jobs to clean and aggregate the data, and orchestrate the workflow using azure data factory for reliable, repeatable processing  
+
+----------
+
+can you develop a realistic end-to-end data engineering application and suggest the technologies to use for that application
